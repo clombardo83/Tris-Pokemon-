@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokémon Tris</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body>
+  <h1>Pokémon Tris</h1>
+  <div id="setup">
+    <h2>Scegli i Pokémon</h2>
+    <div>
+      Giocatore 1:
+      <select id="player1">
+        <option value="pikachu">Pikachu</option>
+        <option value="charmander">Charmander</option>
+        <option value="bulbasaur">Bulbasaur</option>
+        <option value="squirtle">Squirtle</option>
+        <option value="eevee">Eevee</option>
+      </select>
+    </div>
+    <div>
+      Giocatore 2:
+      <select id="player2">
+        <option value="charmander">Charmander</option>
+        <option value="pikachu">Pikachu</option>
+        <option value="bulbasaur">Bulbasaur</option>
+        <option value="squirtle">Squirtle</option>
+        <option value="eevee">Eevee</option>
+      </select>
+    </div>
+    <button onclick="startGame()">Inizia Partita</button>
+  </div>
+  <div id="game" style="display:none;">
+    <div id="board" class="board"></div>
+    <p id="status"></p>
+    <button onclick="resetGame()">Reset</button>
+  </div>
+  <script src="script.js"></script>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.register('sw.js');}</script></body>
+</html>

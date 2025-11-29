@@ -1,0 +1,8 @@
+body { font-family: Arial, sans-serif; text-align: center; }
+.board { display: grid; grid-template-columns: repeat(3, 100px); gap: 5px; margin: 20px auto; }
+.cell { width: 100px; height: 100px; background: #f0f0f0; display: flex; align-items: center; justify-content: center; cursor: pointer; }
+.cell img { width: 80%; animation: popIn 0.4s ease; }
+@keyframes popIn { 0% { transform: scale(0); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+.cell.winner img { animation: winnerFlash 1s infinite; }
+@keyframes winnerFlash { 0%, 100% { filter: brightness(1); } 50% { filter: brightness(2); } }
+.cell:hover { background: #ffe680; transition: background 0.3s; }
